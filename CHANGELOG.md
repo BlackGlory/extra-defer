@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.4.0](https://github.com/BlackGlory/extra-defer/compare/v0.3.1...v0.4.0) (2026-12-08)
+
+
+### ⚠ BREAKING CHANGES
+
+* Node.js v18 => Node.js v22
+
+* upgrade dependencies ([05bff2c](https://github.com/BlackGlory/extra-defer/commit/05bff2c65dda1099df84085148e9b0e64220db36))
+
 ### [0.3.1](https://github.com/BlackGlory/extra-defer/compare/v0.3.0...v0.3.1) (2024-08-16)
 
 
