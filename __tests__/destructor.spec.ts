@@ -3,8 +3,6 @@ import { Destructor } from '@src/destructor.js'
 import { delay } from 'extra-promise'
 import { getErrorPromise } from 'return-style'
 
-const TIME_ERROR = 1
-
 describe('Destructor', () => {
   test('defer', () => {
     const executor = new Destructor()
@@ -72,7 +70,7 @@ describe('Destructor', () => {
       expect(fn1).toBeCalledWith(arg)
       expect(fn2).toBeCalledTimes(1)
       expect(fn2).toBeCalledWith(arg)
-      expect(timestamp1! - timestamp2!).toBeGreaterThanOrEqual(1000 - TIME_ERROR)
+      expect(timestamp1! - timestamp2!).toBeGreaterThanOrEqual(1000)
       expect(executor.size).toBe(0)
     })
 
@@ -126,7 +124,7 @@ describe('Destructor', () => {
       expect(fn1).toBeCalledWith(arg)
       expect(fn2).toBeCalledTimes(1)
       expect(fn2).toBeCalledWith(arg)
-      expect(timestamp1! - timestamp2!).toBeGreaterThanOrEqual(1000 - TIME_ERROR)
+      expect(timestamp1! - timestamp2!).toBeGreaterThanOrEqual(1000)
       expect(executor.size).toBe(0)
     })
 
