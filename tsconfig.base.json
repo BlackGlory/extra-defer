@@ -7,14 +7,11 @@
   , "noImplicitOverride": true
   , "noUnusedLocals": true
   , "noUnusedParameters": true
-  , "baseUrl": "."
+  , "rootDir": "src"
+  , "types": ["*"]
   , "paths": {
-      "@src/*": ["src/*"]
-    , "@test/*": ["__tests__/*"]
+      "@test/*": ["./__tests__/*"]
+    , "@src/*": ["./src/*"]
     }
-  , "plugins": [
-      { "transform": "typescript-transform-paths" }
-    , { "transform": "typescript-transform-paths", "afterDeclarations": true }
-    ]
   }
 }
